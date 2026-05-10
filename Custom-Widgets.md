@@ -10,7 +10,7 @@ things that can go wrong.
 | 2 | `SingleChildWidget` + existing `RenderBox` subclass | You need a new visual effect or a small paint tweak but layout is already covered. |
 | 3 | Custom `RenderObject` subclass | You need layout behavior that no existing `RenderObject` provides (custom flow, non-rectangular bounds, etc.). |
 
-If you know you want level 3, read [rendering.md § Custom RenderObject](Rendering#custom-renderobject)
+If you know you want level 3, read [rendering § Custom RenderObject](Rendering#custom-renderobject)
 for the lower-level details. This document is the conceptual guide.
 
 ---
@@ -244,5 +244,5 @@ managing the child-list protocol, and making `PerformLayout`/`PaintInternal` coo
 Library's dirty flags.
 
 Rather than duplicating the full walkthrough here, read the complete example in
-[rendering.md § Custom RenderObject](Rendering#custom-renderobject) — it shows the
+[rendering § Custom RenderObject](Rendering#custom-renderobject) — it shows the
 `_RenderCircle` pattern end-to-end and is the canonical reference.
