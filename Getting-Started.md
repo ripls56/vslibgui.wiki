@@ -251,4 +251,4 @@ public class HelloWorldGui : GuiBase
 }
 ```
 
-See [Architecture](architecture.md) for a deep dive.
+See [Architecture](Architecture) for a deep dive.
