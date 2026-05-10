@@ -1,8 +1,8 @@
 # Documentation
 | Document | Contents |
 |----------|----------|
-| [Getting Started](getting-started.md) | Create your first GUI screen step by step |
-| [Architecture](architecture.md) | Three-tree model, frame loop, reconciliation |
+| [Getting Started](Getting-Started) | Create your first GUI screen step by step |
+| [Architecture](Architecture) | Three-tree model, frame loop, reconciliation |
 | [Widgets Reference](widgets-reference.md) | Every widget: parameters, behavior, examples |
 | [Windowing](windowing.md) | WindowConfig, drag/resize, multi-window, title bar |
 | [Dialogs](dialogs.md) | `GuiDialogBlockEntityBase`, `WorldAnchor` for floaty positioning |
