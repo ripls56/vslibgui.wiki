@@ -213,4 +213,4 @@ ticker system. If nothing is animating, `BuildDirtyElements()` is a no-op.
 
 **`RepaintBoundary` isolates subtrees.** Subtrees wrapped in `RepaintBoundary` are cached as
 `SKPicture` objects. On frames where nothing in that subtree changed, the picture is replayed
-without re-executing any paint logic. See [Rendering](rendering.md).
+without re-executing any paint logic. See [Rendering](Rendering).
