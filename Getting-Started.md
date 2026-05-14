@@ -63,7 +63,7 @@ public class MyInventoryGui : GuiBase
 describes the UI. The Library turns this into an element tree and a render tree automatically.
 
 `CreateWindowConfig()` defines the window's size, position, and drag/resize behavior. See
-[Windowing](windowing.md) for all options.
+[Windowing](Windowing) for all options.
 
 ## Step 2: Open the GUI
 
@@ -272,4 +272,4 @@ public class HelloWorldGui : GuiBase
 }
 ```
 
-See [Architecture](architecture.md) for a deep dive.
+See [Architecture](Architecture) for a deep dive.
