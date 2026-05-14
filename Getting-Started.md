@@ -2,6 +2,27 @@
 
 This guide walks you through creating a custom GUI screen from scratch.
 
+## Project References
+
+Add these references to your `.csproj`. `Gui.dll` lives wherever you downloaded the
+library; the rest ship with the game and resolve via the `VINTAGE_STORY` environment variable.
+
+```xml
+<Reference Include="Gui">
+  <HintPath>C:\path\to\Gui\bin\Release\Mods\mod\Gui.dll</HintPath>
+  <Private>false</Private>
+</Reference>
+
+<Reference Include="OpenTK.Mathematics">
+  <HintPath>$(VINTAGE_STORY)\Lib\OpenTK.Mathematics.dll</HintPath>
+  <Private>false</Private>
+</Reference>
+<Reference Include="SkiaSharp">
+  <HintPath>$(VINTAGE_STORY)\Lib\SkiaSharp.dll</HintPath>
+  <Private>false</Private>
+</Reference>
+```
+
 ## Step 1: Create a GUI Screen
 
 Subclass `GuiBase`, override `Build()` for the UI and `CreateWindowConfig()` for window
@@ -42,7 +63,7 @@ public class MyInventoryGui : GuiBase
 describes the UI. The Library turns this into an element tree and a render tree automatically.
 
 `CreateWindowConfig()` defines the window's size, position, and drag/resize behavior. See
-[Windowing](Windowing) for all options.
+[Windowing](windowing.md) for all options.
 
 ## Step 2: Open the GUI
 
@@ -251,4 +272,4 @@ public class HelloWorldGui : GuiBase
 }
 ```
 
-See [Architecture](Architecture) for a deep dive.
+See [Architecture](architecture.md) for a deep dive.
